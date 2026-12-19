@@ -16,6 +16,60 @@
   <link rel="stylesheet" href="styles.css">
 
 
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@500&family=Noto+Sans+Devanagari:wght@500&family=Noto+Nastaliq+Urdu:wght@500&display=swap" rel="stylesheet">
+  <style>
+    .ac-page { max-width: 1100px; margin: 0 auto; padding: 2rem 5% 4rem; font-family: 'Nunito', sans-serif; }
+    .ac-page .hero-title { display: block; width: 100%; text-align: center; }
+
+    .ac-first { display: flex; flex-direction: column; min-height: calc(100vh - 100px - 2rem); }
+    .ac-first .ac-pair { margin: auto 0; padding: 3.5rem 0 2.5rem; }
+    .ac-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.75rem; }
+    .ac-school { overflow: hidden; padding: 0 0 1.75rem; border: 1px solid rgba(181, 155, 109, 0.35); border-radius: 4px; background: rgba(25, 22, 18, 0.35); text-align: center; }
+    .ac-credit { margin: 1.5rem 0 0; color: rgba(181, 155, 109, 0.6); font-size: 0.75rem; text-align: center; }
+    .ac-credit a { color: inherit; }
+    .ac-photo { position: relative; height: clamp(130px, calc(100vh - 570px), 340px); margin: 0 0 1.1rem; }
+    .ac-photo img { display: block; width: 100%; height: 100%; object-fit: cover; }
+    .ac-school p { margin: 0; text-align: center; }
+    .ac-school .yr { color: #b59b6d; font-size: 1rem; }
+    .ac-school h3 { margin: 0.7rem 0 0.4rem; color: #fff; font-size: 1.5rem; font-weight: 600; line-height: 1.35; text-align: center; }
+    .ac-school .deg { color: rgba(209, 213, 219, 0.85); font-size: 1rem; }
+    .ac-school dl { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 300px; margin: 1.35rem auto 0; }
+    .ac-school dl div { display: flex; flex-direction: column-reverse; }
+    .ac-school dd { margin: 0; color: #fef3c7; font-size: 2rem; font-weight: 600; line-height: 1.1; }
+    .ac-school dt { margin-top: 0.5rem; color: #b59b6d; font-size: 0.95rem; }
+
+    .ac-page .ac-heading { margin: 5rem 0 3.25rem; padding: 0; border: 0; color: #fef3c7; font-size: 1.6rem; font-weight: 500; line-height: 1.2; text-align: center; }
+    .ac-first + .ac-heading { margin-top: 3rem; }
+    .ac-scores { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.75rem; }
+    .ac-score, .ac-lang { overflow: hidden; border: 1px solid rgba(181, 155, 109, 0.35); border-radius: 4px; background: rgba(25, 22, 18, 0.35); }
+    .ac-score { position: relative; display: flex; align-items: center; justify-content: space-between; padding: 2rem 2.25rem; }
+    .ac-score h3 { margin: 0; color: #fff; font-size: 1.5rem; font-weight: 600; text-align: left; }
+    .ac-score p { margin: 0.3rem 0 0; color: #b59b6d; font-size: 1rem; text-align: left; }
+    .ac-score strong { color: #fef3c7; font-size: 4rem; font-weight: 600; line-height: 1; }
+    .ac-score .bar { position: absolute; left: 0; bottom: 0; height: 4px; background: #b59b6d; }
+    .ac-langs { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.75rem; margin: 0; padding: 0; list-style: none; }
+    .ac-lang { padding: 0 0 1.4rem; text-align: center; list-style: none; }
+    .ac-lang .word { display: flex; align-items: center; justify-content: center; gap: 0.8rem; height: 130px; margin-bottom: 1.2rem; border-bottom: 1px solid rgba(181, 155, 109, 0.25); background: rgba(181, 155, 109, 0.09); color: #fef3c7; font-size: 2.2rem; font-weight: 600; line-height: 1; white-space: nowrap; }
+    .ac-lang .bn { font-family: 'Noto Sans Bengali', sans-serif; font-weight: 500; }
+    .ac-lang .ur { font-family: 'Noto Nastaliq Urdu', serif; font-size: 1.7rem; font-weight: 500; line-height: 1.5; transform: translateY(-0.25rem); }
+    .ac-lang .hi { font-family: 'Noto Sans Devanagari', sans-serif; font-size: 1.7rem; font-weight: 500; }
+    .ac-lang b { display: block; color: #fff; font-size: 1.15rem; font-weight: 500; }
+    .ac-lang small { display: block; margin-top: 0.25rem; color: #b59b6d; font-size: 1rem; }
+    @media (max-width: 700px) {
+        .ac-first { display: block; min-height: 0; }
+      .ac-first .ac-pair { grid-template-columns: minmax(0, 1fr); margin: 0; padding: 2.5rem 0 0; }
+      .ac-photo { height: 190px; }
+      .ac-school h3 { font-size: 1.3rem; }
+      .ac-page .ac-heading, .ac-first + .ac-heading { margin: 3.5rem 0 2.25rem; }
+      .ac-scores { grid-template-columns: minmax(0, 1fr); gap: 1.25rem; }
+      .ac-score { padding: 1.5rem; }
+      .ac-score strong { font-size: 3.2rem; }
+      .ac-langs { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; }
+      .ac-lang .word { height: 100px; gap: 0.5rem; font-size: 1.7rem; }
+      .ac-lang .ur, .ac-lang .hi { font-size: 1.35rem; }
+    }
+  </style>
 </head>
 <body>
 <canvas id="cosmos-engine"></canvas>
@@ -38,142 +92,59 @@
 </nav>
 
 
-<main style="padding-top: 100px;"> 
+<main style="padding-top: 100px;">
+  <div class="ac-page">
 
-<!-- ================= MAIN ACADEMIC SECTION ================= -->
-<section class="academic-hero active" style="padding: 2rem 5%;">
+    <div class="ac-first">
+    <h1 class="hero-title">Academics</h1>
+    <div class="hero-underline"></div>
 
-  <h1 class="hero-title">Academics</h1>
-  <div class="hero-underline"></div>
-  <p class="hero-subtitle">My academic journey</p>
-
-  <!-- MAIN FLEX LAYOUT -->
-  <div style="
-      display: flex;
-      gap: 3rem;
-      margin-top: 3rem;
-      align-items: flex-start;
-      flex-wrap: wrap;
-  ">
-
-    <!-- ================= LEFT: STATS ================= -->
-    <div style="
-        flex: 1;
-        min-width: 250px;
-        display: flex;
-        flex-direction: column;
-        gap: 1rem;
-    ">
-
-      <div class="stat-card">
-        <div class="stat-number">5.00</div>
-        <div class="stat-label">GPA (out of 5.00)</div>
-      </div>
-
-      <div class="stat-card">
-        <div class="stat-number">Top 1%</div>
-        <div class="stat-label">Class Rank</div>
-      </div>
-
-      <div class="stat-card">
-        <div class="stat-number">125th</div>
-        <div class="stat-label">HSC Country Rank</div>
-      </div>
-
-      <div class="stat-card">
-        <div class="stat-number">Govt. Scholarship</div>
-        <div class="stat-label">HSC Government Scholarship Recipient</div>
-      </div>
-<br>
-<br>
-<br>
-<br>
+    <div class="ac-pair">
+        <article class="ac-school">
+          <figure class="ac-photo"><img src="images/dhaka-residential.jpg" alt="Main gate of Dhaka Residential Model College"></figure>
+          <p class="yr">2015 – 2023</p>
+          <h3>Dhaka Residential Model College</h3>
+          <p class="deg">Secondary School Certificate (SSC)</p>
+          <dl><div><dt>GPA of 5.00</dt><dd>5.00</dd></div><div><dt>marks</dt><dd>93.46%</dd></div></dl>
+        </article>
+        <article class="ac-school">
+          <figure class="ac-photo"><img src="images/notre-dame.jpg" alt="Archbishop Ganguli Building at Notre Dame College, Dhaka"></figure>
+          <p class="yr">2023 – 2025</p>
+          <h3>Notre Dame College</h3>
+          <p class="deg">Higher Secondary Certificate (HSC)</p>
+          <dl><div><dt>GPA of 5.00</dt><dd>5.00</dd></div><div><dt>in Dhaka Board</dt><dd>125th</dd></div></dl>
+        </article>
     </div>
-
-    <!-- ================= RIGHT: EDUCATION ================= -->
-    <div style="
-        flex: 2;
-        min-width: 300px;
-    ">
-
-      <div class="education-container" style="margin-top: 0rem;">
-
-        <!-- CARD 1 -->
-        <div class="edu-card">
-          <div class="edu-header">
-            <div class="edu-info">
-              <h3>Notre Dame College, Dhaka-1206</h3>
-            </div>
-            <div class="edu-date">2023 - 2025</div>
-
-            <div style="
-              color: #b59b6d;
-              font-size: 0.9rem;
-              margin-top: 5px;
-              letter-spacing: 1px;
-            ">
-              HSC - Higher Secondary School Certificate | Dhaka Board
-            </div>
-          </div>
-
-          <p class="edu-desc">
-            Current GPA: 5.00/5.00 <br>
-            Position in Board: 125th, Government Scholarship Recipient
-          </p>
-        </div>
-
-        <!-- CARD 2 -->
-        <div class="edu-card" style="margin-top: 1.5rem;">
-          <div class="edu-header">
-            <div class="edu-info">
-              <h3>Dhaka Residential Model College</h3>
-            </div>
-            <div class="edu-date">2015 - 2023</div>
-
-            <div style="
-              color: #b59b6d;
-              font-size: 0.9rem;
-              margin-top: 5px;
-              letter-spacing: 1px;
-            ">
-              SSC - Secondary School Certificate | Dhaka Board
-            </div>
-          </div>
-
-          <p class="edu-desc">
-            Current GPA: 5.00/5.00 <br>
-            Obtained Marks: 1215 out of 1300 (93.46%)
-          </p>
-        </div>
-
-      </div>
 
     </div>
 
+    <h2 class="ac-heading">Test scores</h2>
+    <div class="ac-scores">
+      <article class="ac-score">
+        <div><h3>TOEFL iBT</h3><p>out of 120</p></div>
+        <strong>118</strong>
+        <span class="bar" style="width: 98.3%"></span>
+      </article>
+      <article class="ac-score">
+        <div><h3>SAT</h3><p>out of 1600</p></div>
+        <strong>1510</strong>
+        <span class="bar" style="width: 92.5%"></span>
+      </article>
+    </div>
+
+    <h2 class="ac-heading">Languages</h2>
+    <ul class="ac-langs">
+      <li class="ac-lang"><span class="word" lang="en">English</span><b>English</b><small>C2</small></li>
+      <li class="ac-lang"><span class="word bn" lang="bn">বাংলা</span><b>Bangla</b><small>Native</small></li>
+      <li class="ac-lang"><span class="word" lang="tr">Türkçe</span><b>Turkish</b><small>A1</small></li>
+      <li class="ac-lang"><span class="word"><span class="ur" lang="ur" dir="rtl">اردو</span><span class="hi" lang="hi">हिन्दी</span></span><b>Urdu and Hindi</b><small>A1</small></li>
+    </ul>
+    <p class="ac-credit">Photos: <a href="https://commons.wikimedia.org/wiki/File:Front_Gate_DRMC.jpg">Minhaz Nion / DRMC</a> and <a href="https://commons.wikimedia.org/wiki/File:Archbishop_Ganguli_Building.jpg">Fabian Roudra Baroi</a>, cropped, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></p>
   </div>
-
-</section>
-
-
-<script src="script.js"></script>
-</body>
+</main>
 
 <footer>© 2026 Sheikh Hasin Abrar | All rights reserved</footer>
 
+<script src="script.js"></script>
+</body>
 </html>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
