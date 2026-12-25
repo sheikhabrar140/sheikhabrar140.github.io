@@ -2719,3 +2719,31 @@ section.active {
     box-shadow: 0 0 30px var(--aurora-mid), 0 20px 60px rgba(0, 0, 0, 0.6);
     transform: translateY(-8px);
 }
+
+.project-dates { display: inline-block; margin-top: 0.6rem; padding: 0.2rem 0.75rem; border: 1px solid rgba(181, 155, 109, 0.45); border-radius: 999px; color: #fef3c7; font-size: 0.85rem; letter-spacing: 0.5px; }
+.project-dates.current { background: rgba(181, 155, 109, 0.18); border-color: #b59b6d; }
+
+/* Current work section */
+.current-work { padding: 5rem 2rem; font-family: 'Nunito', sans-serif; }
+.cw-inner { display: grid; grid-template-columns: minmax(0, 1fr) 260px; gap: 4.5rem; align-items: center; max-width: 980px; margin: 0 auto; }
+.cw-kicker { margin: 0; color: #b59b6d; font-size: 0.95rem; letter-spacing: 4px; text-transform: uppercase; }
+.cw-title { margin: 0.8rem 0 0; padding: 0; border: 0; color: #fff; font-size: 3.2rem; font-weight: 700; line-height: 1.12; text-align: left; }
+.cw-desc { margin: 1.2rem 0 0; color: rgba(209, 213, 219, 0.85); font-size: 1.1rem; line-height: 1.75; text-align: left; }
+.cw-stats { display: flex; gap: 3rem; margin: 2rem 0; }
+.cw-stats strong { display: block; color: #fef3c7; font-size: 2.5rem; font-weight: 700; line-height: 1; }
+.cw-stats span { display: block; margin-top: 0.4rem; color: #b59b6d; font-size: 0.9rem; }
+.cw-buttons { display: flex; flex-wrap: wrap; gap: 0.8rem; }
+.cw-btn { display: inline-block; padding: 0.75rem 1.6rem; border: 1px solid #b59b6d; border-radius: 999px; color: #fef3c7; font-size: 1rem; text-decoration: none; transition: background 0.2s; }
+.cw-btn:hover { background: rgba(181, 155, 109, 0.15); }
+.cw-btn-fill { background: #b59b6d; color: #14110a; font-weight: 700; }
+.cw-btn-fill:hover { background: #c9ac78; }
+.cw-cover { display: block; border: 1px solid rgba(181, 155, 109, 0.5); box-shadow: 0 30px 70px rgba(0, 0, 0, 0.75); transform: rotate(-3deg); transition: transform 0.3s; }
+.cw-cover:hover { transform: rotate(0deg) scale(1.03); }
+.cw-cover img { display: block; width: 100%; height: auto; }
+@media (max-width: 800px) {
+  .current-work { padding: 3.5rem 1.5rem; }
+  .cw-inner { grid-template-columns: minmax(0, 1fr); gap: 2.5rem; }
+  .cw-cover { width: 220px; margin: 0 auto; order: -1; }
+  .cw-title { font-size: 2.3rem; }
+  .cw-stats { gap: 2rem; }
+}
